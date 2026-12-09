@@ -59,8 +59,8 @@
   background: linear-gradient(
     to top,
     rgba(250, 246, 238, 0.96) 0%,
-    rgba(250, 246, 238, 0.78) 38%,
-    rgba(250, 246, 238, 0.12) 78%
+    rgba(250, 246, 238, 0.88) 55%,
+    rgba(250, 246, 238, 0.2) 88%
   );
   pointer-events: none;
 }
@@ -80,14 +80,14 @@
   color: var(--c-beige-text);
 }
 
-/* キャッチコピー：筆致のある明朝体で大きく */
+/* キャッチコピー：読みやすいゴシック体で大きく */
 .hero__title {
   margin-top: 10px;
   font-family: var(--f-catch);
-  font-weight: 400;
+  font-weight: 500;
   font-size: clamp(20px, 5.8vw, 56px);
-  line-height: 1.7;
-  letter-spacing: 0.06em;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
@@ -96,9 +96,9 @@
   max-width: 30em;
   margin-top: 18px;
   font-family: var(--f-catch);
-  font-size: clamp(16px, 4.2vw, 21px);
+  font-size: clamp(15px, 4vw, 19px);
   line-height: 2;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   color: var(--c-gray-700);
 }
 

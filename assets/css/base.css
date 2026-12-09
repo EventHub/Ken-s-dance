@@ -20,8 +20,8 @@
   --f-serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
   --f-sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
   --f-en: "Cormorant Garamond", "Times New Roman", serif;
-  /* キャッチコピー専用：筆致を残した明朝体（舞うような線） */
-  --f-catch: "Yuji Mai", "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  /* キャッチコピー用：通常の読みやすいゴシック体（装飾・手書き風フォントは使用しない） */
+  --f-catch: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
 
   /* レイアウト */
   --container: 1120px;
