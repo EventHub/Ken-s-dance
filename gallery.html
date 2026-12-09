@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ギャラリー｜Ken's Dance School</title>
+  <meta name="description" content="Ken's Dance Schoolのレッスンやイベントの様子。">
+
+  <!-- デモ公開中は検索エンジンに載せない（本公開時にこの1行を削除） -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@500;600&family=Yuji+Mai&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくず"><ol><li><a href="index.html">トップ</a></li><li>ギャラリー</li></ol></nav>
+        <p class="page-hero__en">Gallery</p>
+        <h1 class="page-hero__title">ギャラリー</h1>
+        <p class="page-hero__lead">レッスンやイベントの様子をご紹介します。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gallery-grid reveal">
+          <div class="gallery-wide"><img class="photo" src="assets/img/gallery/shoes.jpg" alt="ダンスシューズの足元" loading="lazy"></div>
+          <div><img class="photo" src="assets/img/gallery/lesson-scene.jpg" alt="手を取り合って練習するレッスン風景" loading="lazy"></div>
+          <div><div class="ph" style="--ratio:1/1" data-label="【ギャラリー】パーティー・ショーの雰囲気／集合写真&#10;正方形"></div></div>
+          <div><div class="ph" style="--ratio:1/1" data-label="【ギャラリー】イベント・発表会&#10;正方形"></div></div>
+          <div><div class="ph" style="--ratio:1/1" data-label="【ギャラリー】生徒さんの笑顔&#10;正方形"></div></div>
+          <div><div class="ph" style="--ratio:1/1" data-label="【ギャラリー】スタッフとの1枚&#10;正方形"></div></div>
+          <div class="gallery-wide"><img class="photo" src="assets/img/gallery/studio.jpg" alt="明るいスタジオの全景" loading="lazy" style="object-position:50% 70%"></div>
+        </div>
+        <p class="section-more reveal"><a class="btn btn--ghost" href="#" target="_blank" rel="noopener" data-sns-link="photoGallery" hidden>フォトギャラリーを見る</a></p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-head__en">Contact</span>
+          <h2 class="sec-head__title">まずは無料体験・見学から</h2>
+        </div>
+        <p class="cta-band__lead reveal">無料体験・見学を受け付けています。まずは公式LINEから、お気軽にご連絡ください。お電話でも承ります。</p>
+        <div class="btn-group reveal" data-contact-cta></div>
+        <p class="cta-band__hours reveal">受付 <span data-site="hours"></span>／定休日：<span data-site="closed"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="fixed-cta"></div>
+
+  <!-- 読み込み順に注意：データ（site-data.js）→ 部品 → 描画 → 動き -->
+  <script src="assets/js/site-data.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/render.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

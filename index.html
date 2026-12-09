@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ken's Dance School｜札幌・大通の社交ダンススクール</title>
+  <meta name="description" content="札幌・大通駅徒歩1分の社交ダンススクール。初心者から競技選手まで、様々な年代の方が通っています。無料体験・見学受付中。">
+
+  <!-- デモ公開中は検索エンジンに載せない（本公開時にこの1行を削除） -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <meta property="og:title" content="Ken's Dance School｜札幌・大通の社交ダンススクール">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@500;600&family=Yuji+Mai&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <main>
+
+    <!-- ========== ヒーロー ========== -->
+    <section class="hero" aria-label="メインビジュアル">
+      <div class="hero__slides">
+        <!-- 写真が届いたら <div class="ph"> を <img class="photo" src="assets/img/hero/hero1.jpg" alt="…"> に置き換え -->
+        <div class="hero__slide is-active">
+          <div class="ph" data-label="【ヒーロー写真1】優雅に踊るペアの全身〜ミドルショット&#10;柔らかい自然光・整理されたスタジオ／横長 幅2000px以上"></div>
+        </div>
+        <div class="hero__slide">
+          <div class="ph" data-label="【ヒーロー写真2】ラテンを踊る躍動感のある1枚&#10;横長 幅2000px以上"></div>
+        </div>
+        <div class="hero__slide">
+          <div class="ph" data-label="【ヒーロー写真3】笑顔で手を取って習う生徒さんとスタッフ&#10;横長 幅2000px以上"></div>
+        </div>
+      </div>
+
+      <div class="container hero__inner">
+        <p class="hero__label">Sapporo Ballroom Dance</p>
+        <h1 class="hero__title">ラテンアマチュアチャンピオン<br>多数輩出！</h1>
+        <p class="hero__lead">初心者から競技選手まで。<br>様々な年代の方が通われております。</p>
+        <ul class="hero__badges">
+          <li class="hero__badge">無料体験・見学あり</li>
+          <li class="hero__badge">大通駅 徒歩1分</li>
+          <li class="hero__badge">初心者歓迎</li>
+        </ul>
+        <div class="btn-group" data-contact-cta></div>
+      </div>
+      <span class="hero__scroll" aria-hidden="true">Scroll</span>
+    </section>
+
+    <!-- ========== About ========== -->
+    <section class="section" id="about">
+      <div class="container about__grid">
+        <div class="reveal">
+          <div class="sec-head">
+            <span class="sec-head__en">About</span>
+            <h2 class="sec-head__title">パワーと夢あふれる<br>社交ダンススクール</h2>
+          </div>
+          <p>Ken's Dance Schoolは、札幌・大通駅から徒歩1分の社交ダンススクールです。元気いっぱいで個性派ぞろいの、若くて明るいスタッフがお待ちしています。</p>
+          <p style="margin-top:1em">初心者の方、シニアの方、学生さん、会社員の方、競技選手、そして子どもから大人まで、幅広い世代の方が通われています。</p>
+          <img class="photo" style="margin-top:32px;--ratio:3/2;object-position:50% 70%" src="assets/img/gallery/studio.jpg" alt="明るいスタジオの全景" loading="lazy">
+        </div>
+
+        <div class="feature-list reveal" data-render="strengths"></div>
+      </div>
+    </section>
+
+    <!-- ========== Lesson ========== -->
+    <section class="section section--ivory" id="lesson">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-head__en">Lesson</span>
+          <h2 class="sec-head__title">レッスン案内</h2>
+        </div>
+        <p class="sec-lead sec-lead--center reveal">目的やペースに合わせて選べます。無料体験・見学は、すべてのメニューで受け付けています。</p>
+
+        <div data-render="lessons"></div>
+
+        <div class="section-more reveal"><a class="btn btn--ghost" href="lesson.html">レッスンをくわしく見る</a></div>
+      </div>
+    </section>
+
+    <!-- ========== Target ========== -->
+    <section class="section" id="target">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-head__en">For You</span>
+          <h2 class="sec-head__title">こんな方が通われています</h2>
+        </div>
+        <ul class="target-list reveal">
+          <li class="target-item">はじめての方</li>
+          <li class="target-item">シニアの方</li>
+          <li class="target-item">学生</li>
+          <li class="target-item">会社員の方</li>
+          <li class="target-item">競技選手</li>
+          <li class="target-item">子どもから大人まで</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== Price & Schedule ========== -->
+    <section class="section section--ivory" id="price">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-head__en">Price</span>
+          <h2 class="sec-head__title">料金</h2>
+        </div>
+        <div class="reveal" data-render="pricing"></div>
+
+        <div class="sec-head sec-head--center reveal" style="margin-top:80px" id="schedule">
+          <span class="sec-head__en">Time Table</span>
+          <h2 class="sec-head__title">サークル時間割</h2>
+        </div>
+        <div class="reveal" data-render="schedule"></div>
+
+        <div class="section-more reveal"><a class="btn btn--ghost" href="price.html">料金・時間割をくわしく見る</a></div>
+      </div>
+    </section>
+
+    <!-- ========== Staff ========== -->
+    <section class="section" id="staff">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-head__en">Staff</span>
+          <h2 class="sec-head__title">スタッフ紹介</h2>
+        </div>
+        <div class="staff-card reveal">
+          <div class="ph" style="--ratio:4/5" data-label="【スタッフ写真】高橋さんの笑顔のポートレート（半身・明るい背景）&#10;縦長 4:5"></div>
+          <div>
+            <p class="staff-card__role">ラテンA級ファイナリスト</p>
+            <h3 class="staff-card__name">高橋 憲太朗<small>Kentaro Takahashi</small></h3>
+            <p class="staff-card__text">小学生の時に小林ダンスアカデミーで社交ダンス、ヒップホップ、サルサなど様々なジャンルを学び、競技会や舞台で活躍。海外遠征も果たす。19歳でプロに転向後は、競技だけではなくダンスを広めるため、メディアや映画にも出演し、様々なことにチャレンジしている。</p>
+            <p style="margin-top:24px"><a class="text-link" href="staff.html">プロフィールをくわしく見る</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Gallery ========== -->
+    <section class="section section--ivory" id="gallery">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-head__en">Gallery</span>
+          <h2 class="sec-head__title">スクールの様子</h2>
+        </div>
+        <div class="gallery-grid reveal">
+          <div class="gallery-wide"><img class="photo" src="assets/img/gallery/shoes.jpg" alt="ダンスシューズの足元" loading="lazy"></div>
+          <div><img class="photo" src="assets/img/gallery/lesson-scene.jpg" alt="手を取り合って練習するレッスン風景" loading="lazy"></div>
+          <div><div class="ph" data-label="【ギャラリー】パーティー・ショーの雰囲気／集合写真&#10;正方形"></div></div>
+          <div><div class="ph" data-label="【ギャラリー】イベント・発表会&#10;正方形"></div></div>
+          <div><div class="ph" data-label="【ギャラリー】生徒さんの笑顔&#10;正方形"></div></div>
+        </div>
+        <div class="section-more reveal"><a class="btn btn--ghost" href="gallery.html">ギャラリーをもっと見る</a></div>
+      </div>
+    </section>
+
+    <!-- ========== News ========== -->
+    <section class="section" id="news">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-head__en">News</span>
+          <h2 class="sec-head__title">お知らせ</h2>
+        </div>
+        <div class="reveal" data-render="news" data-limit="3"></div>
+        <div class="section-more reveal" style="text-align:left"><a class="text-link" href="news.html">お知らせ一覧を見る</a></div>
+        <div class="reveal" data-render="colors-teaser" style="margin-top:56px"></div>
+      </div>
+    </section>
+
+    <!-- ========== Access ========== -->
+    <section class="section section--ivory" id="access">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-head__en">Access</span>
+          <h2 class="sec-head__title">アクセス</h2>
+        </div>
+        <div class="access-grid">
+          <dl class="info-list reveal">
+            <div class="info-list__row"><dt>スクール名</dt><dd>Ken's Dance School（ケンズダンススクール）</dd></div>
+            <div class="info-list__row"><dt>所在地</dt><dd><span data-site="zip"></span><br><span data-site="address"></span></dd></div>
+            <div class="info-list__row"><dt>アクセス</dt><dd><span data-site="access"></span></dd></div>
+            <div class="info-list__row"><dt>電話</dt><dd><a href="#" data-tel-link><span data-site="tel"></span></a></dd></div>
+            <div class="info-list__row"><dt>受付時間</dt><dd><span data-site="hours"></span>（定休日：<span data-site="closed"></span>）</dd></div>
+          </dl>
+          <div class="reveal" data-map></div>
+        </div>
+        <div class="section-more reveal"><a class="btn btn--ghost" href="access.html">アクセスをくわしく見る</a></div>
+      </div>
+    </section>
+
+    <!-- ========== Contact CTA ========== -->
+    <section class="cta-band" id="contact">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-head__en">Contact</span>
+          <h2 class="sec-head__title">まずは体験・見学から</h2>
+        </div>
+        <p class="cta-band__lead reveal">無料体験・見学を受け付けています。まずは公式LINEから、お気軽にご連絡ください。お電話でも承ります。</p>
+        <div class="btn-group reveal" data-contact-cta></div>
+        <p class="cta-band__hours reveal">受付 <span data-site="hours"></span>／定休日：<span data-site="closed"></span></p>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="fixed-cta"></div>
+
+  <!-- 読み込み順に注意：データ（site-data.js）→ 部品 → 描画 → 動き -->
+  <script src="assets/js/site-data.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/render.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

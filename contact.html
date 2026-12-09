@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>無料体験・見学・お問い合わせ｜Ken's Dance School</title>
+  <meta name="description" content="Ken's Dance Schoolの無料体験・見学・お問い合わせ。公式LINEまたはお電話で受け付けています。">
+
+  <!-- デモ公開中は検索エンジンに載せない（本公開時にこの1行を削除） -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@500;600&family=Yuji+Mai&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくず"><ol><li><a href="index.html">トップ</a></li><li>無料体験・見学・お問い合わせ</li></ol></nav>
+        <p class="page-hero__en">Contact</p>
+        <h1 class="page-hero__title">無料体験・見学・お問い合わせ</h1>
+        <p class="page-hero__lead">無料体験・見学を受け付けています。<br>まずはLINEで、お気軽にご連絡ください。お電話でも承ります。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <p class="contact-panel__lead">無料体験・見学は、<br>すべてのメニューが対象です。</p>
+          <div class="btn-group" data-contact-cta></div>
+          <p class="contact-panel__hours">受付 <span data-site="hours"></span>／定休日：<span data-site="closed"></span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ivory">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-head__en">Flow</span>
+          <h2 class="sec-head__title">ご利用の流れ</h2>
+        </div>
+        <ol class="steps reveal">
+          <li class="step">
+            <h3 class="step__title">LINEまたはお電話</h3>
+            <p class="step__text">無料体験・見学をご希望とお伝えください。</p>
+          </li>
+          <li class="step">
+            <h3 class="step__title">日程の調整</h3>
+            <p class="step__text">ご都合に合わせて、日時をご案内します。</p>
+          </li>
+          <li class="step">
+            <h3 class="step__title">無料体験・見学</h3>
+            <p class="step__text">スクールにお越しください。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-head__en">Info</span>
+          <h2 class="sec-head__title">スクール情報</h2>
+        </div>
+        <dl class="info-list reveal" style="max-width:760px">
+          <div class="info-list__row"><dt>電話</dt><dd><a href="#" data-tel-link><span data-site="tel"></span></a></dd></div>
+          <div class="info-list__row"><dt>所在地</dt><dd><span data-site="zip"></span> <span data-site="address"></span></dd></div>
+          <div class="info-list__row"><dt>アクセス</dt><dd><span data-site="access"></span></dd></div>
+        </dl>
+        <p class="section-more reveal" style="text-align:left"><a class="text-link" href="access.html">地図を見る</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="fixed-cta"></div>
+
+  <!-- 読み込み順に注意：データ（site-data.js）→ 部品 → 描画 → 動き -->
+  <script src="assets/js/site-data.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/render.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

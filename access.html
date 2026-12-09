@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>アクセス｜Ken's Dance School</title>
+  <meta name="description" content="札幌市営地下鉄 大通駅 徒歩1分。Ken's Dance Schoolへのアクセス。">
+
+  <!-- デモ公開中は検索エンジンに載せない（本公開時にこの1行を削除） -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@500;600&family=Yuji+Mai&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくず"><ol><li><a href="index.html">トップ</a></li><li>アクセス</li></ol></nav>
+        <p class="page-hero__en">Access</p>
+        <h1 class="page-hero__title">アクセス</h1>
+        <p class="page-hero__lead">大通駅から徒歩1分、札幌の中心街にあります。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="access-grid">
+          <dl class="info-list reveal">
+            <div class="info-list__row"><dt>スクール名</dt><dd>Ken's Dance School（ケンズダンススクール）</dd></div>
+            <div class="info-list__row"><dt>所在地</dt><dd><span data-site="zip"></span><br><span data-site="address"></span></dd></div>
+            <div class="info-list__row"><dt>アクセス</dt><dd><span data-site="access"></span></dd></div>
+            <div class="info-list__row"><dt>電話</dt><dd><a href="#" data-tel-link><span data-site="tel"></span></a></dd></div>
+            <div class="info-list__row"><dt>FAX</dt><dd><span data-site="fax"></span></dd></div>
+            <div class="info-list__row"><dt>受付時間</dt><dd><span data-site="hours"></span></dd></div>
+            <div class="info-list__row"><dt>定休日</dt><dd><span data-site="closed"></span></dd></div>
+          </dl>
+          <div class="reveal" data-map></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ivory">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-head__en">Route</span>
+          <h2 class="sec-head__title">お越しの際は</h2>
+        </div>
+        <div class="about__grid">
+          <div class="reveal"><div class="ph" style="--ratio:3/2" data-label="【アクセス写真】ビルの外観と入口&#10;横長 3:2"></div></div>
+          <div class="reveal">
+            <p>乙井ビルの4階です。<!-- 要確認：大通駅からの具体的な道順（出口番号・目印）はスクールに確認して追記 --></p>
+            <p style="margin-top:1em">場所が分かりにくいときは、お電話またはLINEでお気軽にお問い合わせください。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-head__en">Contact</span>
+          <h2 class="sec-head__title">まずは無料体験・見学から</h2>
+        </div>
+        <p class="cta-band__lead reveal">無料体験・見学を受け付けています。まずは公式LINEから、お気軽にご連絡ください。お電話でも承ります。</p>
+        <div class="btn-group reveal" data-contact-cta></div>
+        <p class="cta-band__hours reveal">受付 <span data-site="hours"></span>／定休日：<span data-site="closed"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="fixed-cta"></div>
+
+  <!-- 読み込み順に注意：データ（site-data.js）→ 部品 → 描画 → 動き -->
+  <script src="assets/js/site-data.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/render.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

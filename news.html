@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>お知らせ｜Ken's Dance School</title>
+  <meta name="description" content="Ken's Dance Schoolのお知らせ・イベント情報。">
+
+  <!-- デモ公開中は検索エンジンに載せない（本公開時にこの1行を削除） -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@500;600&family=Yuji+Mai&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくず"><ol><li><a href="index.html">トップ</a></li><li>お知らせ</li></ol></nav>
+        <p class="page-hero__en">News</p>
+        <h1 class="page-hero__title">お知らせ</h1>
+        
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="reveal" data-render="news"></div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-head__en">Contact</span>
+          <h2 class="sec-head__title">まずは無料体験・見学から</h2>
+        </div>
+        <p class="cta-band__lead reveal">無料体験・見学を受け付けています。まずは公式LINEから、お気軽にご連絡ください。お電話でも承ります。</p>
+        <div class="btn-group reveal" data-contact-cta></div>
+        <p class="cta-band__hours reveal">受付 <span data-site="hours"></span>／定休日：<span data-site="closed"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="fixed-cta"></div>
+
+  <!-- 読み込み順に注意：データ（site-data.js）→ 部品 → 描画 → 動き -->
+  <script src="assets/js/site-data.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/render.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

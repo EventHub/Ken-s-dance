@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>レッスン案内｜Ken's Dance School</title>
+  <meta name="description" content="プライベート、グループ、カップル、サークル、フリーダンス、ダンスタイム。Ken's Dance Schoolのレッスン案内。無料体験・見学受付中。">
+
+  <!-- デモ公開中は検索エンジンに載せない（本公開時にこの1行を削除） -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@500;600&family=Yuji+Mai&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero page-hero--photo">
+      <div class="page-hero__bg" aria-hidden="true" style="background-image:url('assets/img/hero/lesson-hero.jpg');background-position:50% 10%"></div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくず"><ol><li><a href="index.html">トップ</a></li><li>レッスン案内</li></ol></nav>
+        <p class="page-hero__en">Lesson</p>
+        <h1 class="page-hero__title">レッスン案内</h1>
+        <p class="page-hero__lead">目的やペースに合わせて選べます。<br>無料体験・見学は、すべてのメニューで受け付けています。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div data-render="lesson-rows"></div>
+      </div>
+    </section>
+
+    <section class="section section--ivory">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-head__en">Circle Class</span>
+          <h2 class="sec-head__title">サークルのクラス</h2>
+        </div>
+        <div class="reveal" data-render="circle-menus"></div>
+        <p class="notice">※ 曜日と時間は<a class="text-link" href="price.html#schedule">サークル時間割</a>をご覧ください。内容は変わることがあります。</p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="sec-head sec-head--center reveal">
+          <span class="sec-head__en">Contact</span>
+          <h2 class="sec-head__title">まずは無料体験・見学から</h2>
+        </div>
+        <p class="cta-band__lead reveal">無料体験・見学を受け付けています。まずは公式LINEから、お気軽にご連絡ください。お電話でも承ります。</p>
+        <div class="btn-group reveal" data-contact-cta></div>
+        <p class="cta-band__hours reveal">受付 <span data-site="hours"></span>／定休日：<span data-site="closed"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="fixed-cta"></div>
+
+  <!-- 読み込み順に注意：データ（site-data.js）→ 部品 → 描画 → 動き -->
+  <script src="assets/js/site-data.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/render.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
