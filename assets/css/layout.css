@@ -1,0 +1,322 @@
+/* ==========================================================
+   layout.css — コンテナ・ヘッダー・フッター・固定CTAバー
+   ========================================================== */
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: 72px;
+  background: var(--c-white);
+}
+
+.section--ivory {
+  background: var(--c-ivory);
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-block: 104px;
+  }
+}
+
+/* ---------- ヘッダー ---------- */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  height: var(--header-h);
+  background: rgba(250, 246, 238, 0.94);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(184, 159, 122, 0.28);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  max-width: calc(1280px + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.site-logo {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding-block: 6px;
+}
+
+.site-logo img {
+  height: 100%;
+  width: auto;
+  /* 余白を詰めて背景を透過したロゴ（logo-trim.png）を使用 */
+}
+
+.site-logo__text {
+  display: none;
+  font-family: var(--f-en);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--c-gray-900);
+}
+
+.global-nav {
+  display: none;
+}
+
+.nav-toggle {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  z-index: 120;
+}
+
+.nav-toggle span {
+  position: absolute;
+  left: 11px;
+  right: 11px;
+  height: 1.5px;
+  background: var(--c-gray-900);
+  transition: transform 0.4s var(--ease), opacity 0.3s;
+}
+
+.nav-toggle span:nth-child(1) { top: 16px; }
+.nav-toggle span:nth-child(2) { top: 22px; }
+.nav-toggle span:nth-child(3) { top: 28px; }
+
+.nav-open .nav-toggle span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.nav-open .nav-toggle span:nth-child(2) { opacity: 0; }
+.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+/* スマホのドロワーメニュー */
+.drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 95; /* ヘッダー(100)より下：閉じるボタンを隠さない */
+  padding: calc(var(--header-h) + 24px) var(--gutter) 40px;
+  background: var(--c-ivory);
+  overflow-y: auto;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s var(--ease), visibility 0.4s;
+}
+
+.nav-open .drawer {
+  opacity: 1;
+  visibility: visible;
+}
+
+.nav-open {
+  overflow: hidden;
+}
+
+.drawer__list a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 16px 4px;
+  border-bottom: 1px solid var(--c-beige);
+  font-family: var(--f-serif);
+  font-size: 18px;
+  letter-spacing: 0.1em;
+}
+
+.drawer__list small,
+.global-nav small {
+  font-family: var(--f-en);
+  font-style: italic;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  color: var(--c-beige-text);
+}
+
+.drawer__cta {
+  display: grid;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+@media (min-width: 1024px) {
+  .nav-toggle,
+  .drawer {
+    display: none;
+  }
+
+  .global-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .global-nav__list {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+  }
+
+  .global-nav__list a {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    padding-block: 6px;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    line-height: 1.4;
+  }
+
+  /* ホバーで下線が左から伸びる */
+  .global-nav__list a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1px;
+    background: var(--c-beige-deep);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.45s var(--ease);
+  }
+
+  .global-nav__list a:hover::after,
+  .global-nav__list a[aria-current="page"]::after {
+    transform: scaleX(1);
+  }
+
+  .site-logo {
+    padding-block: 8px;
+  }
+}
+
+/* ---------- フッター ---------- */
+.site-footer {
+  padding: 64px 0 40px;
+  background: var(--c-gray-900);
+  color: #e9e6e0;
+  font-size: 14px;
+}
+
+.site-footer a {
+  color: inherit;
+}
+
+.site-footer__grid {
+  display: grid;
+  gap: 40px;
+}
+
+.site-footer__brand {
+  font-family: var(--f-en);
+  font-size: 28px;
+  letter-spacing: 0.06em;
+  color: #fff;
+  line-height: 1.3;
+}
+
+.site-footer__brand small {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--f-sans);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: #bdb8ae;
+}
+
+.site-footer__info {
+  margin-top: 20px;
+  line-height: 1.9;
+  color: #d8d4cc;
+}
+
+.site-footer__nav {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4px 24px;
+  align-content: start;
+}
+
+.site-footer__nav a {
+  display: inline-block;
+  padding: 6px 0;
+  color: #d8d4cc;
+  transition: color 0.3s;
+}
+
+.site-footer__nav a:hover {
+  color: #fff;
+}
+
+.site-footer__sns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: 20px;
+}
+
+.site-footer__sns a {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 2px;
+}
+
+.site-footer__copy {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: var(--f-en);
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  color: #a7a299;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .site-footer__grid {
+    grid-template-columns: 1.3fr 1fr;
+    gap: 64px;
+  }
+}
+
+/* ---------- スマホ固定CTAバー ---------- */
+.fixed-cta {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 90;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 8px;
+  padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom));
+  background: rgba(250, 246, 238, 0.96);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(184, 159, 122, 0.3);
+}
+
+.fixed-cta .btn {
+  min-height: 46px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+body {
+  padding-bottom: 68px;
+}
+
+@media (min-width: 768px) {
+  .fixed-cta {
+    display: none;
+  }
+
+  body {
+    padding-bottom: 0;
+  }
+}
